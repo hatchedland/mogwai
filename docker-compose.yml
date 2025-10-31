@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: ./mogwai-backend
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./mogwai-backend:/app
+      - /app/node_modules
+    env_file:
+      - ./mogwai-backend/.env
+
+  frontend:
+    build: ./mogwai-extension
+    volumes:
+      - ./mogwai-extension:/app
+      - /app/node_modules
