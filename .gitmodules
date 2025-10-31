@@ -1,0 +1,6 @@
+[submodule "mogwai-extension"]
+	path = mogwai-extension
+	url = git@github.com:hatchedland/mogwai-extension.git
+[submodule "mogwai-backend"]
+	path = mogwai-backend
+	url = git@github.com:hatchedland/mogwai-backend.git
